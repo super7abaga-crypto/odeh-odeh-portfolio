@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: odeh-odeh-portfolio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
