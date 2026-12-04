@@ -10,8 +10,11 @@ A responsive, one-page portfolio for Odeh Odeh, Junior Backend Developer. Built 
 - Education and work experience
 - Contact and professional links
 
+## Technical case studies
+Each featured project has a case study on the page (`#freshmart`, `#matchlab`, `#deepfake`, `#campusflow`) covering the request flow, data model, authentication and session handling, key engineering decisions and known limits. All of it is taken from the project source code.
+
 ## Projects featured
-- **Freshmart:** grocery e-commerce application (Python, FastAPI). Demo payment methods are simulated.
+- **Freshmart:** grocery e-commerce application (Python, FastAPI, Jinja2, HTMX, TypeScript, PostgreSQL). Demo payment methods are simulated.
 - **MatchLab:** football match predictor using Elo-based ratings (Python, FastAPI). Probabilities are estimates, not guarantees.
 - **Deepfake Multimedia Detection:** experimental image, video and audio analysis (Python, PyTorch). Results are probabilistic, not definitive proof.
 - **CampusFlowNext:** completed Python command-line ticket management system with JSON persistence.
