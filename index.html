@@ -19,6 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -51,7 +54,7 @@
   </div>
   <div class="case-grid">
     <div><h4>The problem</h4><p>A small local grocery needs a catalogue, a cart, delivery details, order tracking and a way for the shop to see incoming orders, without shipping a single-page application and a separate API host. The shop also needs a way to confirm orders and payments that it can actually operate.</p></div>
-    <div><h4>My role</h4><p>Personal project. I designed and built the application: the FastAPI service, the Jinja2 pages, the JSON API, both database implementations and the test suite.</p></div>
+    <div><h4>My role</h4><p>Personal project. My work on it covers the FastAPI service, the Jinja2 pages, the JSON API, both storage implementations and the test suite.</p></div>
   </div>
 
   <h4>Request flow</h4>
@@ -109,7 +112,7 @@
   </div>
   <div class="case-grid">
     <div><h4>The problem</h4><p>Football predictions online are usually either vague or dishonest, with confident percentages that no model can support. I wanted calibrated probabilities and a system honest enough to say when it does not know a team.</p></div>
-    <div><h4>My role</h4><p>Personal project. I built the rating engine, the command line tool, the data sync and the read-only web adapter.</p></div>
+    <div><h4>My role</h4><p>Personal project. My work on it covers the rating engine, the command line tool, the data sync and the read-only web adapter.</p></div>
   </div>
 
   <h4>How the rating works</h4>
@@ -143,7 +146,7 @@
   </ul>
 
   <h4>The hardest lesson</h4>
-  <p>I built a walk-forward evaluator: predict a match, then update the ratings with the result, then move on. My first version scored the model against matches whose results had already been folded into the ratings, so every number looked excellent. That is leakage, and it made the model look better than it was. After the fix the honest numbers were lower and the conclusion changed. The same caution applies to coverage: the committed ratings cover one league, so teams outside it default to 1500 and are flagged as unrated rather than presented as genuinely rated.</p>
+  <p>A walk-forward evaluator checks this: predict a match, then update the ratings with the result, then move on. The first version scored the model against matches whose results had already been folded into the ratings, so every number looked excellent. That is leakage, and it made the model look better than it was. After the fix the honest numbers were lower and the conclusion changed. The same caution applies to coverage: the committed ratings cover one league, so teams outside it default to 1500 and are flagged as unrated rather than presented as genuinely rated.</p>
   <p class="limits"><strong>Known limits:</strong> partial league coverage with a default rating for unknown teams, free-tier cold starts, and no write endpoint by design.</p>
 
   <div class="evidence">
@@ -163,7 +166,7 @@
   </div>
   <div class="case-grid">
     <div><h4>The problem</h4><p>Manipulated media is now cheap to produce, and a simple fake or real label is not useful to someone deciding whether to trust a file. The system needed to classify three ways, show its reasoning, and be honest that the output is probability, not proof.</p></div>
-    <div><h4>My role</h4><p>Personal project. I built the API, the media handling, the detector routing and the evaluation scripts.</p></div>
+    <div><h4>My role</h4><p>Personal project. My work on it covers the API, the media handling, the detector routing and the evaluation scripts.</p></div>
   </div>
 
   <h4>Request flow</h4>
@@ -185,7 +188,7 @@
   <p>The weights total about 1.5 GB and are cached once under <code>HF_HOME</code>, after which the system runs fully offline. That matters when demonstrating without reliable internet.</p>
 
   <h4>Evaluation</h4>
-  <p>I measured the image path on a 36-file set, 18 fake and 18 real. It reached an AUC of 0.9537, and at a strict 0.60 threshold it scored 0.9722 accuracy with 0.9474 precision and 1.0 recall. A separate 0.40 threshold exists to flag borderline files for review instead of accusing them. <strong>This is a smoke test, not a benchmark</strong>: 36 files is far too small to claim general accuracy, and I report it that way.</p>
+  <p>The image path was measured on a 36-file set, 18 fake and 18 real. It reached an AUC of 0.9537, and at a strict 0.60 threshold it scored 0.9722 accuracy with 0.9474 precision and 1.0 recall. A separate 0.40 threshold exists to flag borderline files for review instead of accusing them. <strong>This is a smoke test, not a benchmark</strong>: 36 files is far too small to claim general accuracy, so it is reported that way.</p>
 
   <h4>Challenges I worked through</h4>
   <ul class="bullets">
